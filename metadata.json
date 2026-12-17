@@ -1,0 +1,6 @@
+{
+  "name": "OpenForge AI",
+  "description": "An open-source AI-powered development workspace to generate, edit, preview, manage, and publish web apps and 2D browser games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
